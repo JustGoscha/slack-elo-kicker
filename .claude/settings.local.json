@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun init:*)",
+      "Bash(bun build:*)",
+      "Bash(bun remove:*)",
+      "Bash(brew list:*)",
+      "Bash(brew install:*)",
+      "Bash(supabase init:*)",
+      "Bash(supabase migration:*)",
+      "Bash(supabase link:*)",
+      "Bash(supabase db:*)",
+      "Bash(bunx vercel:*)"
+    ]
+  }
+}

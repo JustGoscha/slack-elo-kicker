@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS players (
+  user_id TEXT PRIMARY KEY,
+  elo REAL DEFAULT 1000,
+  wins INTEGER DEFAULT 0,
+  losses INTEGER DEFAULT 0
+);
+
+CREATE TABLE IF NOT EXISTS matches (
+  id SERIAL PRIMARY KEY,
+  winners JSONB NOT NULL,
+  losers JSONB NOT NULL,
+  elo_change REAL NOT NULL,
+  created_at TIMESTAMPTZ DEFAULT NOW()
+);
