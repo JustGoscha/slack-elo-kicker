@@ -14,7 +14,7 @@
         "command": "/kicker",
         "url": "https://slack-elo-kicker.vercel.app/api/slack/events",
         "description": "Log a kicker match or view the leaderboard",
-        "usage_hint": "@winner vs @loser | leaderboard",
+        "usage_hint": "1v1: @winner vs @loser | 2v2: @winner1 @winner2 vs @loser1 @loser2 | leaderboard",
         "should_escape": true
       }
     ]
