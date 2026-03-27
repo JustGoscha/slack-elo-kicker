@@ -10,7 +10,9 @@
       "Bash(supabase migration:*)",
       "Bash(supabase link:*)",
       "Bash(supabase db:*)",
-      "Bash(bunx vercel:*)"
+      "Bash(bunx vercel:*)",
+      "Bash(git rm:*)",
+      "Bash(gh repo:*)"
     ]
   }
 }
